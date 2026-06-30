@@ -1,0 +1,40 @@
+## Node
+node_modules/
+dist/
+build/
+.env
+*.env.local
+npm-debug.log*
+
+## Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+## Docker
+.docker/
+
+## AI Models (large binary files)
+ai-service/saved_models/*.pkl
+ai-service/saved_models/*.pt
+ai-service/saved_models/*.pth
+
+## Logs
+*.log
+logs/
+
+## IDE
+.vscode/settings.json
+.idea/
+*.swp
+
+## OS
+.DS_Store
+Thumbs.db
+
+## MongoDB data
+data/
