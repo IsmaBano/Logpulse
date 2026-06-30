@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LogPulse 🔍⚡
 
 > **AI-powered distributed log analysis and anomaly detection for modern microservices.**
@@ -268,3 +269,7 @@ logpulse/
 ## 📄 License
 
 MIT © 2025 LogPulse Contributors
+=======
+# Logpulse
+Built LogPulse, an AI-powered real-time log monitoring platform using React, Node.js, FastAPI, Kafka, Redis, MongoDB, and Docker. Implemented live log streaming, Isolation Forest-based anomaly detection, WebSockets, scalable microservices, and Prometheus/Grafana monitoring.
+>>>>>>> 2e5a9929a3aac4e83585de7d7528f00abca58334
