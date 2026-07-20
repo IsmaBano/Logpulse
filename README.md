@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-# LogPulse 🔍⚡
+
+# LogPulse ⚡
 
 > **AI-powered distributed log analysis and anomaly detection for modern microservices.**
 
