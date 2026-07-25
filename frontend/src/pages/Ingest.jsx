@@ -201,7 +201,7 @@ export default function Ingest() {
             </button>
           </div>
 
-          {/* cURL Example */}
+          cURL Example
           <div className="card">
             <h2 className="text-slate-200 font-semibold text-sm mb-3">API Usage</h2>
             <pre className="bg-surface-900 rounded-lg p-3 text-[11px] text-slate-300 overflow-x-auto font-mono leading-relaxed">

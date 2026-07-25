@@ -49,7 +49,7 @@ app.get("/health", (req, res) => {
 const wss = new WebSocketServer({ server, path: "/ws" });
 wsManager.init(wss);
 
-// ─── Bootstrap ───────────────────────────────────────────────────────────────
+
 async function bootstrap() {
   try {
     await connectMongoDB();
